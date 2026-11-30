@@ -104,3 +104,8 @@ db.version(15).stores({
 db.version(16).stores({
   chits: '++id',
 })
+
+// v17: CIBIL reports - each report holds its score, accounts (with month-by-month payment history), enquiries and details
+db.version(17).stores({
+  cibil: '++id, date',
+})
